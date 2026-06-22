@@ -1,0 +1,33 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Terraform working directories and lock files
+.terraform/
+
+# Variable files that may contain secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Plan output
+*.tfplan
+tfplan
+
+# Build artifacts (zipped Lambda package)
+build/
+
+/scripts/.venv/
+/evidence/
+/lessons/
+
+# Archived local state (pre-remote-backend; holds plaintext secrets)
+/.local-state-archive
+
+# Editor + python caches
+/.vscode
+__pycache__/
+*.pyc
